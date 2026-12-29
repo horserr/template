@@ -13,15 +13,18 @@ catalog or documentation page can link to each template repository instead.
 
 ## Standalone Dev Container templates
 
-Each Dev Container template now has its own repository:
+Each Dev Container template has its own repository and is included here as a
+maintainer convenience submodule:
 
-- [`base`](https://github.com/horserr/template-base)
-- [`latex`](https://github.com/horserr/template-latex)
-- [`python`](https://github.com/horserr/template-python)
+- [`base`](templates/base/) ([repository](https://github.com/horserr/template-base))
+- [`latex`](templates/latex/) ([repository](https://github.com/horserr/template-latex))
+- [`python`](templates/python/) ([repository](https://github.com/horserr/template-python))
 
 These follow the [Dev Container Template specification](https://containers.dev/implementors/templates/).
-Shared CI can be centralized with reusable GitHub Actions workflows. Git
-submodules are intentionally not used as the user-facing distribution.
+Use `git clone --recurse-submodules` for a complete checkout, or initialize
+existing clones with `git submodule update --init --recursive`. The submodules
+are not the user-facing distribution; use the individual repositories for
+publishing and consuming templates.
 
 New Copier project templates should follow the same one-template-per-repository
 rule, for example Docker, Docker Compose, and Python with `uv`, Ruff, and

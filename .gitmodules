@@ -1,0 +1,9 @@
+[submodule "templates/base"]
+	path = templates/base
+	url = https://github.com/horserr/template-base.git
+[submodule "templates/latex"]
+	path = templates/latex
+	url = https://github.com/horserr/template-latex.git
+[submodule "templates/python"]
+	path = templates/python
+	url = https://github.com/horserr/template-python.git
