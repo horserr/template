@@ -1,8 +1,0 @@
-{
-  "id": "base",
-  "version": "0.0.1",
-  "name": "basic dev container",
-  "description": "basic dev container",
-  "publisher": "horserr",
-  "keywords": ["ubunut", "base"]
-}
